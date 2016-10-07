@@ -226,6 +226,8 @@ docker run \
   /apps/redis/redis.conf
 ```
 
+* Wait until the server is ready (check output).
+
 * Stress the `redis` instance as follows:
 
 ```
